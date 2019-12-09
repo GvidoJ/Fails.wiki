@@ -1,5 +1,5 @@
-**Apraksts par BME280 **
-**Izmantošanas iespējas** - Ar BME280 iespējamām funkcijām šis sensors ir piemērots ikvienai laika apstākļu/vides jutības nepieciešamībai.
+
+**BME 280 Izmantošanas iespējas** - Ar BME280 iespējamām funkcijām šis sensors ir piemērots ikvienai laika apstākļu/vides jutības nepieciešamībai.
 Piemēram:
 * GPS navigācijas uzlabošana
 * Laika ziņas (Temperatūra, mitrums, spiediens)
